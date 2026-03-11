@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Game Store</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Catalogo de Juegos</h1>
+
+<div class="controls">
+
+<label>Juegos por página</label>
+
+<select id="limitSelect">
+<option value="6">6</option>
+<option value="9" selected>9</option>
+<option value="12">12</option>
+</select>
+
+<span id="pageInfo"></span>
+
+</div>
+
+<div id="loader" class="loader"></div>
+
+<div id="games" class="games"></div>
+
+<div id="pagination" class="pagination"></div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
